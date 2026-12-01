@@ -3,7 +3,6 @@ import Navbar from "@/components/Navbar";
 import { motion } from "framer-motion";
 import { Check } from "lucide-react";
 // import { useEffect } from "react";
-import { Helmet } from "react-helmet-async";
 // import { useNavigate } from 'react-router-dom';
 
 export default function ThankYou() {
@@ -19,19 +18,7 @@ export default function ThankYou() {
     
     return (
         <>
-            <Helmet>
-                <meta name="robots" content="noindex" />
-                <title>Thank you | Olympic Park Community Pharmacy</title>
-                <meta
-                    name="description"
-                    content="Learn more about Olympic Park Community Pharmacy, our mission, location, and commitment to quality healthcare."
-                />
-
-                <meta
-                    name="keywords"
-                    content="Olympic Park Community Pharmacy, pharmacy, prescription refill, Calgary pharmacy, medication review"
-                />
-            </Helmet>
+            <meta name="robots" content="noindex" />
             <div className="min-h-screen bg-background">
                 <Navbar />
                 <section className="flex min-h-screen items-center justify-center bg-linear-to-b from-white to-green-50 px-4">

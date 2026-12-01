@@ -110,6 +110,7 @@ export const Licenses = [
   {
     name: "Alberta College of Pharmacy",
     img: "/ACP_License.png",
+    thumbnail: "/ACP_License.webp",
     expiry: "June 30, 2027",
     no: "4966"
   }

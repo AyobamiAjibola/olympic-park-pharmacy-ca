@@ -1,6 +1,5 @@
 import { Footer } from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import { Helmet } from "react-helmet-async";
 import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { Mail, MapPin, Phone, Printer, ShieldCheck } from "lucide-react";
@@ -44,18 +43,6 @@ export default function License() {
 
     return (
         <>
-            <Helmet>
-                <title>License | Olympic Park Community Pharmacy</title>
-                <meta
-                    name="description"
-                    content="Contact Olympic Park Community Pharmacy License"
-                />
-        
-                <meta
-                    name="keywords"
-                    content="Olympic Park Community Pharmacy, pharmacy, prescription refill, Calgary pharmacy, medication review"
-                />
-            </Helmet>
             <div className="min-h-screen bg-linear-to-br from-emerald-50 via-white to-blue-50">
                 <Navbar />
                 <section className="mx-auto max-w-7xl px-5 py-10 md:pt-20 md:px-8 lg:px-12">
@@ -69,9 +56,9 @@ export default function License() {
                         <span className="inline-flex items-center rounded-full border border-blue-100 bg-white px-2 py-1 text-xs font-semibold text-main shadow-sm">
                             {t("license.badge")}
                         </span>
-                        <span className="md:max-w-[60vw] mt-6 inline-block text-3xl md:text-4xl font-bold text-main">
+                        <h1 data-hero-heading className="md:max-w-[60vw] mt-6 inline-block text-3xl md:text-4xl font-bold text-main">
                             {t("license.title")}
-                        </span>
+                        </h1>
                         <span className="md:max-w-[50vw] inline-block text-sm md:text-base font-normal text-slate-600">
                             {t("license.subTitle")}
                         </span>
@@ -129,7 +116,7 @@ export default function License() {
                                                         className="group cursor-zoom-in relative rounded-xl border border-slate-200 bg-slate-50 p-3 transition hover:border-main hover:shadow-md"
                                                     >
                                                         <img
-                                                            src={license.img}
+                                                            src={license.thumbnail}
                                                             alt={license.name}
                                                             className="h-44 w-44 rounded-lg object-contain"
                                                         />

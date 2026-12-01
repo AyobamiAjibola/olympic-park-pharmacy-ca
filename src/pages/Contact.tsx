@@ -1,6 +1,5 @@
 import { Footer } from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import { Helmet } from "react-helmet-async";
 import { Mail, MapPin, Phone, Clock, Send, MessageCircle, Printer } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { location, mapUrl, open_mon_fri, open_sat, open_sun, pharmEmail, pharmFax, pharmPhone, pharmWhatsApp, province } from '@/constant/helper';
@@ -75,18 +74,6 @@ export default function Contact() {
 
   return (
     <>
-      <Helmet>
-        <title>Contact Us | Olympic Park Community Pharmacy</title>
-        <meta
-          name="description"
-          content="Contact Olympic Park Community Pharmacy for prescriptions, appointments, consultations, and healthcare inquiries."
-        />
-
-        <meta
-          name="keywords"
-          content="Olympic Park Community Pharmacy, pharmacy, prescription refill, Calgary pharmacy, medication review"
-        />
-      </Helmet>
       <div className="min-h-screen bg-linear-to-br from-emerald-50 via-white to-blue-50">
         <Navbar />
         <section className="mx-auto max-w-7xl px-5 py-10 md:pt-20 md:px-8 lg:px-12">
@@ -101,9 +88,9 @@ export default function Contact() {
             <span className="inline-flex items-center rounded-full border border-blue-100 bg-white px-2 py-1 text-xs font-semibold text-main shadow-sm">
               {t("contact_us.badge")}
             </span>
-            <span className="md:max-w-[60vw] mt-6 inline-block text-3xl md:text-4xl font-bold text-main">
+            <h1 data-hero-heading className="md:max-w-[60vw] mt-6 inline-block text-3xl md:text-4xl font-bold text-main">
               {t("contact_us.title")}
-            </span>
+            </h1>
             <span className="md:max-w-[50vw] inline-block text-sm md:text-base font-normal text-slate-600">
               {t("contact_us.subTitle")}
             </span>

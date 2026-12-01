@@ -8,7 +8,6 @@ import {
   FileText,
   Send,
 } from "lucide-react";
-import { Helmet } from "react-helmet-async";
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import { Button } from "@/components/ui/button";
@@ -80,18 +79,6 @@ export default function Complaint() {
 
     return (
         <>
-            <Helmet>
-                <title>Complaint | Olympic Park Community Pharmacy</title>
-                <meta
-                    name="description"
-                    content="Contact Olympic Park Complaint"
-                />
-        
-                <meta
-                    name="keywords"
-                    content="Olympic Park Community Pharmacy, pharmacy, prescription refill, Calgary pharmacy, medication review"
-                />
-            </Helmet>
             <div className="min-h-screen bg-linear-to-br from-emerald-50 via-white to-blue-50">
                 <Navbar />
                 <main className="min-h-screen bg-slate-50 px-4 pb-16">
@@ -106,9 +93,9 @@ export default function Complaint() {
                             <div className="rounded-full bg-white p-4 shadow-md">
                                 <MessageCircle className="h-8 w-8 text-main" />
                             </div>
-                            <span className="md:max-w-[60vw] mt-6 inline-block text-3xl md:text-4xl font-bold text-main">
+                            <h1 data-hero-heading className="md:max-w-[60vw] mt-6 inline-block text-3xl md:text-4xl font-bold text-main">
                                 {t("complain.title")}
-                            </span>
+                            </h1>
                             <span className="md:max-w-[50vw] inline-block text-sm md:text-base font-normal text-slate-600">
                                 {t("complain.subTitle")}
                             </span>

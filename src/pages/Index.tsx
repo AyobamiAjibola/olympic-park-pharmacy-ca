@@ -1,6 +1,5 @@
 import { Footer } from '@/components/Footer';
 import Navbar from '@/components/Navbar';
-import { Helmet } from "react-helmet-async";
 import {
   Mail,
   Clock,
@@ -58,6 +57,22 @@ const Index = () => {
   const [email, setEmail] = useState<string>("")
   const [dateOfBirth, setDateOfBirth] = useState("");
   const [isFormValid, setIsFormValid] = useState(false);
+  const [videoReady, setVideoReady] = useState(false);
+
+  useEffect(() => {
+    let frame = 0;
+    const startAfterPaint = () => {
+      frame = requestAnimationFrame(() => {
+        frame = requestAnimationFrame(() => setVideoReady(true));
+      });
+    };
+    if (document.readyState === "complete") startAfterPaint();
+    else window.addEventListener("load", startAfterPaint, { once: true });
+    return () => {
+      window.removeEventListener("load", startAfterPaint);
+      cancelAnimationFrame(frame);
+    };
+  }, []);
 
   const handleSubmitSubscribe = async () => {
     setLoading(true)
@@ -158,17 +173,6 @@ const Index = () => {
 
   return (
     <>
-      <Helmet>
-        <title>Home | Olympic Park Community Pharmacy</title>
-        <meta
-          name="description"
-          content="Olympic Park Community Pharmacy provides prescription support, health consultations, refills, appointment booking, and friendly pharmacy care."
-        />
-        <meta
-          name="keywords"
-          content="Olympic Park Community Pharmacy, pharmacy, prescription refill, Calgary pharmacy, medication review"
-        />
-      </Helmet>
       
       <div className="min-h-screen bg-slate-50 text-slate-900">
         <main>
@@ -182,10 +186,10 @@ const Index = () => {
               muted
               loop
               playsInline
-              poster="/pharmacy-hero.jpg"
-            >
-              <source src="/pharmacy_vid.mp4" type="video/mp4" />
-            </video>
+              poster="/pharmacy-hero.webp"
+              preload="none"
+              src={videoReady ? "/pharmacy_vid.mp4" : undefined}
+            />
 
             {/* Dark Overlay */}
             <div className="absolute inset-0 bg-black/10" />
@@ -203,12 +207,9 @@ const Index = () => {
                   {t("HomePage.hero.badge")}
                 </span>
 
-                <span className="hidden md:block text-white text-4xl mt-6 font-bold leading-tight sm:text-5xl md:text-6xl text-left">
-                  {t("HomePage.hero.title")} Olympic Park <br/> Community Pharmacy
-                </span>
-                <span className="block md:hidden text-white text-4xl mt-6 font-bold leading-tight sm:text-5xl md:text-6xl text-left">
-                  {t("HomePage.hero.title")} Olympic Park Community Pharmacy
-                </span>
+                <h1 data-hero-heading className="block text-white text-4xl mt-6 font-bold leading-tight sm:text-5xl md:text-6xl text-left">
+                  {t("HomePage.hero.title")} Olympic Park <br className="hidden md:block" /> Community Pharmacy
+                </h1>
 
                 <p className="mt-6 text-lg leading-tight text-white md:text-xl text-left md:max-w-2xl font-normal">
                   {t("HomePage.hero.subText")}
@@ -252,7 +253,9 @@ const Index = () => {
               <div className="grid items-start gap-6 lg:grid-cols-[0.9fr_1.1fr]">
                 <div className="relative">
                   <img
-                    src="/choose.jpg"
+                    src="/choose.webp"
+                    loading="lazy"
+                    decoding="async"
                     alt="Pharmacist helping a customer at a pharmacy counter"
                     className="w-full h-90 object-cover rounded-3xl shadow-2xl"
                   />
@@ -427,7 +430,7 @@ const Index = () => {
 
                       <div className="space-y-2 ">
                         <div className='flex items-center gap-1'>
-                          <label className="block text-left text-sm font-semibold text-gray-700">
+                          <label htmlFor="dob" className="block text-left text-sm font-semibold text-gray-700">
                             Date Of Birth
                           </label>
                           <p className='text-red-600 text-left'>*</p>

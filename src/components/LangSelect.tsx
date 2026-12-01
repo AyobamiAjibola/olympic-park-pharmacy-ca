@@ -25,6 +25,7 @@ export default function LangSelect({changeLanguage, lang, isHome}: IProps) {
         </span>
         
         <select
+            aria-label="Language"
             value={lang}
             onChange={(e)=>changeLanguage(e.target.value)}
             className={`opacity-0 w-6 cursor-pointer`}

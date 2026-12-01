@@ -2,7 +2,6 @@ import { useLocation, useNavigate } from "react-router-dom";
 import { useEffect } from "react";
 import { Footer } from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import { Helmet } from "react-helmet-async";
 import { Button } from "@/components/ui/button";
 
 const NotFound = () => {
@@ -15,10 +14,7 @@ const NotFound = () => {
 
   return (
      <>
-        <Helmet>
-          <title>404 | Olympic Park Community Pharmacy</title>
-          <meta name="description" content="Trusted pharmacy care, prescription services, and healthcare support in Calgary." />
-        </Helmet>
+        <meta name="robots" content="noindex" />
         <div className="min-h-screen bg-background">
           <Navbar/>
             <main className="flex flex-col items-center justify-center px-6 py-24 text-center">

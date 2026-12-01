@@ -1,6 +1,5 @@
 import { Footer } from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import { Helmet } from "react-helmet-async";
 import { Swiper, SwiperSlide } from "swiper/react";
 import "swiper/css";
 import "swiper/css/navigation";
@@ -18,18 +17,6 @@ export default function Services() {
 
   return (
     <>
-        <Helmet>
-          <title>Services | Olympic Park Community Pharmacy</title>
-          <meta
-            name="description"
-            content="Explore prescription refills, medication reviews, consultations, and pharmacy services at Olympic Park Community Pharmacy."
-          />
-
-          <meta
-            name="keywords"
-            content="Olympic Park Community Pharmacy, pharmacy, prescription refill, Calgary pharmacy, medication review"
-          />
-        </Helmet>
         
         <div className="min-h-screen bg-background">
           <main>
@@ -39,9 +26,9 @@ export default function Services() {
                 <span className="inline-flex items-center rounded-full border border-blue-100 bg-white px-2 py-1 text-xs font-semibold text-main shadow-sm">
                   Trusted Healthcare Support
                 </span>
-                <span className="mt-6 inline-block text-3xl md:text-6xl font-bold text-main">
+                <h1 data-hero-heading className="mt-6 inline-block text-3xl md:text-6xl font-bold text-main">
                   {t("HomePage.services.title")}
-                </span>
+                </h1>
                 <span className="inline-block text-sm md:text-lg font-normal text-slate-600">
                   {t("HomePage.services.subTitle")}
                 </span>

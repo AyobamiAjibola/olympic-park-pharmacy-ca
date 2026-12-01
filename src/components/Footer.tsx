@@ -1,7 +1,6 @@
 import { location, pharmPhone, province } from "@/constant/helper";
-import logo from "../assets/logo.png";
 import { useTranslation } from "react-i18next";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 
 const pharmacyInfo = [
   {
@@ -24,7 +23,6 @@ const pharmacyInfo = [
 
 export function Footer() {
   const { t } = useTranslation();
-  const navigate = useNavigate();
 
   return (
     <footer className="bg-main text-white">
@@ -33,7 +31,7 @@ export function Footer() {
           <div className="flex items-center gap-3 mb-4">
             <div className="bg-white rounded-2xl p-1">
               <img
-                src={logo}
+                src="/logo.webp"
                 alt="Olympic Park Community Pharmacy logo"
                 className="w-14 h-14 object-contain"
               />
@@ -71,12 +69,12 @@ export function Footer() {
         <div className="">
           <h3 className="font-semibold mb-3 text-xl">Quick Links</h3>
           <ul className="space-y-3 text-sm text-blue-100 leading-tight cursor-pointer">
-            <li><a onClick={()=>navigate('/')} className="hover:text-white">{t("Navigation.home")}</a></li>
-            <li><a onClick={()=>navigate('/services')} className="hover:text-white">{t("Navigation.services")}</a></li>
-            <li><a onClick={()=>navigate('/about')} className="hover:text-white">{t("Navigation.about")}</a></li>
-            <li><a onClick={()=>navigate('/contact')} className="hover:text-white">{t("Navigation.contact")}</a></li>
-            <li><a onClick={()=>navigate('/careers')} className="hover:text-white">{t("Navigation.career")}</a></li>
-            <li><a onClick={()=>navigate('/privacy-policy')} className="hover:text-white">Privacy Policy</a></li>
+            <li><Link to="/" className="hover:text-white">{t("Navigation.home")}</Link></li>
+            <li><Link to="/services" className="hover:text-white">{t("Navigation.services")}</Link></li>
+            <li><Link to="/about" className="hover:text-white">{t("Navigation.about")}</Link></li>
+            <li><Link to="/contact" className="hover:text-white">{t("Navigation.contact")}</Link></li>
+            <li><Link to="/careers" className="hover:text-white">{t("Navigation.career")}</Link></li>
+            <li><Link to="/privacy-policy" className="hover:text-white">Privacy Policy</Link></li>
           </ul>
         </div>
         <div className="my-6 bg-white/30 h-[0.5px] block md:hidden"/>

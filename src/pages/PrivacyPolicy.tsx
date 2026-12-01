@@ -1,7 +1,6 @@
 import { Footer } from '@/components/Footer';
 import Navbar from '@/components/Navbar'
 import type { ReactNode } from 'react';
-import { Helmet } from 'react-helmet-async'
 
 interface PolicySectionProps {
   number: number;
@@ -40,18 +39,6 @@ function PolicyList({ items }: { items: string[] }) {
 export default function PrivacyPolicy() {
   return (
      <>
-        <Helmet>
-            <title>Privacy Policy | Olympic Park Community Pharmacy</title>
-            <meta
-                name="description"
-                content="Contact Olympic Park Privacy Policy"
-            />
-    
-            <meta
-                name="keywords"
-                content="Olympic Park Community Pharmacy, pharmacy, prescription refill, Calgary pharmacy, medication review"
-            />
-        </Helmet>
         <div className="min-h-screen bg-linear-to-br from-emerald-50 via-white to-blue-50">
             <Navbar />
             <main className="min-h-screen bg-gray-50">
@@ -60,9 +47,9 @@ export default function PrivacyPolicy() {
                         <span className="inline-flex items-center rounded-full border border-blue-100 bg-white px-2 py-1 text-xs font-semibold text-main shadow-sm">
                             Olympic Park Community Pharmacy
                         </span>
-                        <span className="mt-6 inline-block text-3xl md:text-6xl font-bold text-main">
+                        <h1 data-hero-heading className="mt-6 inline-block text-3xl md:text-6xl font-bold text-main">
                             Privacy Policy
-                        </span>
+                        </h1>
                         <span className="inline-block text-sm md:text-lg font-normal text-slate-600 mt-4">
                             Updated on June 17, 2026
                         </span>

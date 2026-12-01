@@ -1,6 +1,5 @@
 import { Footer } from "@/components/Footer";
 import Navbar from "@/components/Navbar";
-import { Helmet } from "react-helmet-async";
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import { FORM_LINK } from "@/constant/helper";
@@ -10,17 +9,6 @@ export default function Career() {
 
     return (
         <>
-            <Helmet>
-                <title>Career | Olympic Park Community Pharmacy</title>
-                <meta
-                    name="description"
-                    content="Olympic Park Community Pharmacy provides prescription support, health consultations, refills, appointment booking, and friendly pharmacy care."
-                />
-                <meta
-                    name="keywords"
-                    content="Olympic Park Community Pharmacy, pharmacy, prescription refill, Calgary pharmacy, medication review"
-                />
-            </Helmet>
             
             <div className="min-h-screen bg-background">
                 <Navbar />
@@ -35,9 +23,9 @@ export default function Career() {
                             {t("Career.badge")}
                         </span>
 
-                        <span className="my-6 text-3xl font-bold tracking-tight text-main">
+                        <h1 data-hero-heading className="my-6 text-3xl font-bold tracking-tight text-main">
                             {t("Career.title")}
-                        </span>
+                        </h1>
 
                         <p className="mt-6 text-lg leading-relaxed text-slate-600 max-w-2xl mx-auto">
                             {t("Career.subTitle")}

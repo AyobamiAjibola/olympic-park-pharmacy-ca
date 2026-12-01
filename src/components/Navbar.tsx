@@ -3,7 +3,6 @@ import { ArrowDown, ArrowUp, ChevronDown, Menu, X } from "lucide-react";
 import { NavLink } from "./NavLink";
 import { Button } from "../components/ui/button";
 import { cn } from "../lib/utils";
-import logo from "../assets/logo.png";
 import { useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import LangSelect from "./LangSelect";
@@ -43,7 +42,7 @@ const Navbar = () => {
       <nav className="flex h-20 max-w-7xl px-5 md:px-8 mx-auto items-center justify-between lg:px-10">
         <NavLink to="/" className="flex items-center">
           <img
-            src={logo}
+            src="/logo.webp"
             alt="Olympic Park Community Pharmacy logo"
             className="w-20 h-20 md:w-10 md:h-10 lg:w-20 lg:h-20 object-contain"
           />

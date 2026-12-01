@@ -1,5 +1,7 @@
+import { createPortal } from "react-dom";
+import { origin, pages, pharmacy, notFound, thankYou, servicePages } from "./seo/pages.js";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
-import { BrowserRouter, Outlet, Route, Routes, useLocation } from "react-router-dom";
+import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import { Toaster as Sonner } from "@/components/ui/sonner";
 import { Toaster } from "./components/ui/toaster.tsx";
 import { TooltipProvider } from "@/components/ui/tooltip";
@@ -20,13 +22,22 @@ import ServiceDetail from "./pages/ServiceDetail";
 
 const queryClient = new QueryClient();
 
-function CanonicalPage() {
+function RouteHead() {
   const { pathname } = useLocation();
   const path = pathname.replace(/\/$/, "") || "/";
+  const indexable = Object.hasOwn(pages, path);
+  const meta = indexable ? pages[path as keyof typeof pages] : path === "/thank-you" ? thankYou : notFound;
   return (
     <>
-      <link rel="canonical" href={"https://www.olympicparkpharmacy.ca" + path} />
-      <Outlet />
+      <title>{meta.title}</title>
+      <meta name="description" content={meta.description} />
+      <meta property="og:title" content={meta.title} />
+      <meta property="og:description" content={meta.description} />
+      {indexable && <link rel="canonical" href={origin + path} />}
+      {(indexable || path === "/thank-you") && !Object.hasOwn(servicePages, path) && (
+        <meta name="keywords" content="Olympic Park Community Pharmacy, pharmacy, prescription refill, Calgary pharmacy, medication review" />
+      )}
+      {createPortal(<script type="application/ld+json">{JSON.stringify(pharmacy)}</script>, document.head)}
     </>
   );
 }
@@ -38,20 +49,19 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <ScrollToTop />
+        <RouteHead />
         <Routes>
-          <Route element={<CanonicalPage />}>
-            <Route path="/" element={<Index />} />
-            <Route path="/about" element={<About />} />
-            <Route path="/contact" element={<Contact />} />
-            <Route path="/services" element={<Services />} />
-            <Route path="/services/prescription-delivery" element={<ServiceDetail page="DeliveryPage" />} />
-            <Route path="/services/travel-vaccines" element={<ServiceDetail page="TravelPage" />} />
-            <Route path="/careers" element={<Career />} />
-            <Route path="/license" element={<License />} />
-            <Route path="/complaint" element={<Complaint />} />
-            <Route path="/team" element={<Team />} />
-            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
-          </Route>
+          <Route path="/" element={<Index />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/contact" element={<Contact />} />
+          <Route path="/services" element={<Services />} />
+          <Route path="/services/prescription-delivery" element={<ServiceDetail page="DeliveryPage" />} />
+          <Route path="/services/travel-vaccines" element={<ServiceDetail page="TravelPage" />} />
+          <Route path="/careers" element={<Career />} />
+          <Route path="/license" element={<License />} />
+          <Route path="/complaint" element={<Complaint />} />
+          <Route path="/team" element={<Team />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
           <Route path="/thank-you" element={<ThankYou />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />

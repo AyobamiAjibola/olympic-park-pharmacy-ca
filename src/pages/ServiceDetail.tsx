@@ -1,28 +1,12 @@
 import { ChevronDown, Clock, MapPin, MessageCircle, Pill, Quote, Stethoscope, Syringe, Truck } from "lucide-react";
 import { createPortal } from "react-dom";
-import { Helmet } from "react-helmet-async";
+import { serviceSchemas } from "@/seo/pages.js";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { Footer } from "@/components/Footer";
 import Navbar from "@/components/Navbar";
 import { BOOKING_LINK } from "@/constant/helper";
 import type en from "@/locales/en.json";
-
-const site = "https://olympicparkpharmacy.ca";
-const provider = {
-  "@type": "Pharmacy",
-  name: "Olympic Park Community Pharmacy",
-  telephone: "+1-403-900-5553",
-  url: site,
-  address: {
-    "@type": "PostalAddress",
-    streetAddress: "30 Canada Olympic Common SW",
-    addressLocality: "Calgary",
-    addressRegion: "AB",
-    postalCode: "T3H 6K4",
-    addressCountry: "CA",
-  },
-};
 
 const reasonIcons = {
   DeliveryPage: [Truck, Clock, Stethoscope, MessageCircle],
@@ -51,14 +35,6 @@ export default function ServiceDetail({ page }: { page: "DeliveryPage" | "Travel
   const { t } = useTranslation();
   const copy = t(page, { returnObjects: true }) as typeof en.DeliveryPage;
   const delivery = page === "DeliveryPage";
-  const schema = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    name: copy.title,
-    provider,
-    areaServed: (delivery ? ["Calgary", "Airdrie"] : ["Calgary"]).map(name => ({ "@type": "City", name })),
-    ...(delivery && { offers: { "@type": "Offer", price: "0", priceCurrency: "CAD" } }),
-  };
   const button = "inline-flex w-full items-center justify-center rounded-xl border border-main px-8 py-4 font-semibold sm:w-auto";
   const primary = button + " bg-main text-white hover:bg-main/90";
   const secondary = button + " bg-white text-main hover:bg-slate-50";
@@ -76,11 +52,9 @@ export default function ServiceDetail({ page }: { page: "DeliveryPage" | "Travel
   return (
     <>
       {createPortal(
-        <Helmet>
-          <title>{copy.metaTitle}</title>
-          <meta name="description" content={copy.metaDescription} />
-          <script type="application/ld+json">{JSON.stringify(schema)}</script>
-        </Helmet>,
+        serviceSchemas(copy, delivery).map(schema => (
+          <script key={schema["@type"]} type="application/ld+json">{JSON.stringify(schema)}</script>
+        )),
         document.head,
       )}
       <Navbar />
