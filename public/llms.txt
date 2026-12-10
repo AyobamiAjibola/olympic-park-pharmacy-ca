@@ -9,8 +9,11 @@
 
 ## Services
 
+- [Prescription transfer](https://www.olympicparkpharmacy.ca/services/prescription-transfer): fill in one form and we contact your old pharmacy for you
 - [Free prescription delivery](https://www.olympicparkpharmacy.ca/services/prescription-delivery): same-day delivery anywhere in Calgary and Airdrie when you order by 2pm
 - [Travel vaccines and travel consultations](https://www.olympicparkpharmacy.ca/services/travel-vaccines): every travel vaccine except yellow fever
+- [Compounding, arranged and delivered](https://www.olympicparkpharmacy.ca/services/compounding): Delivery is free anywhere in Calgary and Airdrie.
+- [Medication blister packs](https://www.olympicparkpharmacy.ca/services/blister-packs): medicines sorted into blister packs by date and time, delivered free anywhere in Calgary and Airdrie
 - [All services](https://www.olympicparkpharmacy.ca/services): prescriptions and refills, prescription transfers, blister packs, medication reviews, flu shots and vaccinations, prescribing for minor conditions, strep testing ($20), free RSV, flu and COVID testing, diabetic and ostomy supplies, direct billing to insurance, and compounded medicines arranged and delivered (not made on site)
 
 ## About

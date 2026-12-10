@@ -94,6 +94,7 @@
       "services": [
         {
           "title": "Préparation magistrale",
+          "link": "/services/compounding",
           "desc": "Chaque patient a des besoins de santé uniques, et les médicaments standards ne conviennent pas toujours. Nous travaillons avec votre professionnel de la santé pour obtenir des médicaments magistraux dans des dosages, des formes ou des combinaisons sur mesure qui ne sont pas toujours offerts dans le commerce, et nous vous les livrons. C’est particulièrement utile pour les enfants qui ont du mal à avaler des comprimés, les patients qui ont besoin de formulations sans allergènes, les personnes qui ont besoin d’un dosage précis et toute personne qui gère une maladie chronique. Notre pharmacien vous guide et vous accompagne tout au long de votre traitement.",
           "short_desc": "Nous obtenons des médicaments personnalisés adaptés à vos besoins de santé, et nous vous les livrons."
         },
@@ -122,6 +123,7 @@
 
         {
           "title": "Emballage de conformité",
+          "link": "/services/blister-packs",
           "desc": "La gestion de plusieurs médicaments peut parfois devenir complexe, surtout pour les patients prenant plusieurs ordonnances à différents moments de la journée. Notre service d’emballage de conformité est conçu pour simplifier la gestion des médicaments en organisant vos médicaments dans des emballages clairement identifiés et faciles à suivre, classés par date et heure. Ce service aide à réduire les doses oubliées, les erreurs médicamenteuses et la confusion en s’assurant que les médicaments sont pris correctement et selon l’horaire prescrit. L’emballage de conformité est particulièrement bénéfique pour les aînés, les personnes vivant avec des maladies chroniques, les aidants naturels et les patients ayant des routines médicamenteuses complexes.",
           "short_desc": "Un emballage organisé conçu pour vous aider à prendre vos médicaments correctement et à temps."
         },

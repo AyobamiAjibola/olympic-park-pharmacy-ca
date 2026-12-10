@@ -4,14 +4,27 @@ import { serviceSchemas } from "@/seo/pages.js";
 import { useTranslation } from "react-i18next";
 import { Link } from "react-router-dom";
 import { Footer } from "@/components/Footer";
+import TransferForm from "@/components/TransferForm";
+import { useFormFeedback } from "@/components/useFormFeedback";
 import Navbar from "@/components/Navbar";
 import { BOOKING_LINK } from "@/constant/helper";
 import type en from "@/locales/en.json";
 
 const reasonIcons = {
+  TransferPage: [Stethoscope, Truck, Clock, MessageCircle],
   DeliveryPage: [Truck, Clock, Stethoscope, MessageCircle],
   TravelPage: [Syringe, Pill, MessageCircle, MapPin],
+  CompoundingPage: [Pill, Truck, MessageCircle, MapPin],
+  BlisterPage: [Pill, Clock, Truck, MessageCircle],
 };
+
+const primaryAction = {
+  TransferPage: "transfer",
+  DeliveryPage: "call",
+  TravelPage: "book",
+  CompoundingPage: "call",
+  BlisterPage: "call",
+} as const;
 
 const sectionSpacing = "px-5 py-12 md:px-8 md:py-16";
 const sectionTitle = "text-2xl font-bold text-main md:text-3xl";
@@ -31,18 +44,22 @@ function FaqItem({ q, a }: { q: string; a: string }) {
   );
 }
 
-export default function ServiceDetail({ page }: { page: "DeliveryPage" | "TravelPage" }) {
+export default function ServiceDetail({ page }: { page: keyof typeof primaryAction }) {
   const { t } = useTranslation();
   const copy = t(page, { returnObjects: true }) as typeof en.DeliveryPage;
-  const delivery = page === "DeliveryPage";
+  const feedback = useFormFeedback();
+  const transferFirst = primaryAction[page] === "transfer";
+  const callFirst = primaryAction[page] === "call";
   const button = "inline-flex w-full items-center justify-center rounded-xl border border-main px-8 py-4 font-semibold sm:w-auto";
   const primary = button + " bg-main text-white hover:bg-main/90";
   const secondary = button + " bg-white text-main hover:bg-slate-50";
-  const call = <a href="tel:+14039005553" className={delivery ? primary : secondary}>{copy.ctaCall}</a>;
+  const call = <a href="tel:+14039005553" className={callFirst ? primary : secondary}>{copy.ctaCall}</a>;
   const actions = (
     <div className="mt-6 flex flex-col justify-center gap-3 sm:flex-row">
-      {delivery ? (
+      {callFirst ? (
         <>{call}<Link to="/#prescription" className={secondary}>{copy.ctaSecondary}</Link></>
+      ) : transferFirst ? (
+        <><a href="#prescription" className={primary}>{copy.ctaSecondary}</a>{call}</>
       ) : (
         <><a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer" className={primary}>{copy.ctaSecondary}</a>{call}</>
       )}
@@ -52,7 +69,7 @@ export default function ServiceDetail({ page }: { page: "DeliveryPage" | "Travel
   return (
     <>
       {createPortal(
-        serviceSchemas(copy, delivery).map(schema => (
+        serviceSchemas(copy, page).map(schema => (
           <script key={schema["@type"]} type="application/ld+json">{JSON.stringify(schema)}</script>
         )),
         document.head,
@@ -89,6 +106,7 @@ export default function ServiceDetail({ page }: { page: "DeliveryPage" | "Travel
             </ol>
           </div>
         </section>
+        {transferFirst && <TransferForm {...feedback} />}
         <section className={sectionSpacing + " bg-slate-50"}>
           <div className="mx-auto max-w-6xl">
             <h2 className={sectionTitle}>{copy.reasons.title}</h2>
@@ -131,6 +149,8 @@ export default function ServiceDetail({ page }: { page: "DeliveryPage" | "Travel
             <div className="mt-5 font-semibold text-main underline underline-offset-4">
               {copy.prose.linkHref === "BOOKING_LINK" ? (
                 <a href={BOOKING_LINK} target="_blank" rel="noopener noreferrer">{copy.prose.linkText}</a>
+              ) : copy.prose.linkHref.startsWith("#") ? (
+                <a href={copy.prose.linkHref}>{copy.prose.linkText}</a>
               ) : (
                 <Link to={copy.prose.linkHref}>{copy.prose.linkText}</Link>
               )}

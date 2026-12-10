@@ -23,7 +23,7 @@ async function writePage(file, meta, address) {
   ];
   const schemas = [pharmacy];
   const service = address && servicePages[address.pathname];
-  if (service) schemas.push(...serviceSchemas(en[service], service === "DeliveryPage"));
+  if (service) schemas.push(...serviceSchemas(en[service], service));
   for (const schema of schemas) {
     tags.push(`<script data-initial-indexing type="application/ld+json">${JSON.stringify(schema).replaceAll("<", "\\u003c")}</script>`);
   }

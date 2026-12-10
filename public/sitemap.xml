@@ -17,12 +17,24 @@
     <loc>https://www.olympicparkpharmacy.ca/services</loc>
   </url>
 
+
   <url>
     <loc>https://www.olympicparkpharmacy.ca/services/prescription-delivery</loc>
   </url>
 
   <url>
     <loc>https://www.olympicparkpharmacy.ca/services/travel-vaccines</loc>
+  </url>
+
+  <url>
+    <loc>https://www.olympicparkpharmacy.ca/services/compounding</loc>
+  </url>
+
+  <url>
+    <loc>https://www.olympicparkpharmacy.ca/services/blister-packs</loc>
+  </url>
+  <url>
+    <loc>https://www.olympicparkpharmacy.ca/services/prescription-transfer</loc>
   </url>
 
   <url>

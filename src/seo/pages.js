@@ -2,8 +2,11 @@ import en from "../locales/en.json" with { type: "json" };
 
 export const origin = "https://www.olympicparkpharmacy.ca";
 export const servicePages = {
+  "/services/prescription-transfer": "TransferPage",
   "/services/prescription-delivery": "DeliveryPage",
   "/services/travel-vaccines": "TravelPage",
+  "/services/compounding": "CompoundingPage",
+  "/services/blister-packs": "BlisterPage",
 };
 
 export const pages = {
@@ -85,15 +88,15 @@ export const pharmacy = {
   ],
 };
 
-export function serviceSchemas(copy, delivery) {
+export function serviceSchemas(copy, page) {
   return [
     {
       "@context": "https://schema.org",
       "@type": "Service",
       name: copy.title,
       provider: { "@id": pharmacy["@id"] },
-      areaServed: (delivery ? ["Calgary", "Airdrie"] : ["Calgary"]).map(name => ({ "@type": "City", name })),
-      ...(delivery && { offers: { "@type": "Offer", price: "0", priceCurrency: "CAD" } }),
+      areaServed: (page === "TravelPage" ? ["Calgary"] : ["Calgary", "Airdrie"]).map(name => ({ "@type": "City", name })),
+      ...(page === "DeliveryPage" && { offers: { "@type": "Offer", price: "0", priceCurrency: "CAD" } }),
     },
     {
       "@context": "https://schema.org",

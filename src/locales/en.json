@@ -89,6 +89,7 @@
             "services": [
                 {
                     "title": "Compounding",
+                    "link": "/services/compounding",
                     "desc": "Every patient has unique healthcare needs, and sometimes standard medications are not the best fit. We work with your healthcare provider to arrange compounded medication in customized strengths, dosage forms or combinations that may not be commercially available, and we deliver it to you. This is especially helpful for children who struggle to swallow tablets, patients who need allergy-friendly formulations, people with specific dosage adjustments, and anyone managing a chronic condition that needs personalized care. Our pharmacist guides and supports you throughout your treatment.",
                     "short_desc":
                     "We arrange personalized medications made for your health needs, and deliver them to you."
@@ -124,6 +125,7 @@
                 },
                 {
                     "title": "Compliance Packaging",
+                    "link": "/services/blister-packs",
                     "desc": "Managing multiple medications can sometimes become confusing, especially for patients taking several prescriptions at different times throughout the day. Our compliance packaging service is designed to simplify medication management by organizing your medications into clearly labeled, easy-to-follow packages sorted by date and time. This service helps reduce missed doses, medication errors, and confusion by ensuring medications are taken correctly and according to schedule. Compliance packaging is especially beneficial for seniors, individuals managing chronic conditions, caregivers supporting loved ones, and patients with complex medication routines. Proper medication adherence plays an important role in improving treatment effectiveness, preventing complications, and supporting better overall health outcomes. By providing organized and convenient packaging solutions, we help patients stay consistent with their treatment plans while offering greater peace of mind, independence, and confidence in managing their medications safely and effectively.",
                     "short_desc":
                     "Organized medication packaging designed to help you take medications correctly and on schedule."
@@ -298,7 +300,7 @@
     "badge": "Free delivery, Calgary and Airdrie",
     "title": "Free same-day prescription delivery in Calgary and Airdrie",
     "subTitle": "Order by 2pm for same-day delivery. No delivery fee, anywhere in Calgary or Airdrie. Skip the drive and the parking lot.",
-    "proofLine": "5.0 stars on Google from 31 reviews.",
+    "proofLine": "5.0 stars on Google from 30+ reviews.",
     "proofQuote": "“Amazing service! Very reliable!”",
     "ctaCall": "Call (403) 900-5553",
     "ctaSecondary": "Transfer your prescription",
@@ -390,13 +392,210 @@
       "linkHref": "/#prescription"
     }
   },
+  "CompoundingPage": {
+    "metaTitle": "Compounding Pharmacy Calgary | Olympic Park Community Pharmacy",
+    "metaDescription": "Need a medicine in a strength or form you can't buy ready-made? We arrange compounded medicines in Calgary and deliver them free to your door.",
+    "badge": "Compounding, arranged and delivered",
+    "title": "Compounded medicines in Calgary, arranged and delivered",
+    "subTitle": "When a standard medicine doesn't fit, a compounded one is made in the strength or form you need. We arrange it for you, then deliver it free anywhere in Calgary and Airdrie.",
+    "proofLine": "5.0 stars on Google from 30+ reviews.",
+    "proofQuote": "“He took the time to answer my questions and made sure I understood everything about my prescription.”",
+    "ctaCall": "Call (403) 900-5553",
+    "ctaSecondary": "Transfer your prescription",
+    "areaLine": "At 30 Canada Olympic Common SW, Calgary. Free delivery anywhere in Calgary and Airdrie.",
+    "quotesTitle": "What patients say",
+    "quotes": [
+      "“He takes the time to clearly explain the purpose of each medication and discuss any potential side effects.”",
+      "“They break down complex medical info into practical, easy-to-understand advice without any jargon.”",
+      "“Pramod is very compassionate and helpful. I will always visit his pharmacy for my prescriptions”"
+    ],
+    "quoteSource": "Google review",
+    "faqTitle": "Questions about compounded medicines",
+    "faqs": [
+      {
+        "q": "Do you make compounded medicines in your pharmacy?",
+        "a": "No. Our pharmacy licence doesn't allow compounding on site. We arrange your compounded medicine and deliver it to you."
+      },
+      {
+        "q": "What can be compounded?",
+        "a": "A different strength, a different form, such as a liquid instead of a tablet, a combination of medicines, or a version without an ingredient you're allergic to. Call us and ask about yours."
+      },
+      {
+        "q": "Do I need a prescription?",
+        "a": "Most compounded medicines need one. Call us and we'll tell you what yours needs."
+      },
+      {
+        "q": "How long does it take?",
+        "a": "It depends on the medicine. Call us with your prescription and we'll tell you when to expect it."
+      },
+      {
+        "q": "Will my insurance cover it?",
+        "a": "It depends on your plan. Call us and we'll help you check your coverage."
+      },
+      {
+        "q": "Is delivery free?",
+        "a": "Yes. Delivery is free anywhere in Calgary and Airdrie."
+      }
+    ],
+    "finalTitle": "Tablet too big? Strength too small?",
+    "finalText": "Call us with your prescription. We'll arrange the version that fits and bring it to your door.",
+    "hours": "Monday to Friday 9am - 7pm, Saturday 10am - 4pm, Sunday 10am - 2pm",
+    "crossLinkText": "Need your regular prescriptions delivered too? Free same-day delivery in Calgary and Airdrie",
+    "crossLinkHref": "/services/prescription-delivery",
+    "steps": {
+      "title": "How we arrange a compounded medicine",
+      "items": [
+        {
+          "title": "Get us your prescription",
+          "text": "Bring in the prescription for your compounded medicine. Already filled somewhere else? Transfer it to us with our form and we'll contact your old pharmacy for you."
+        },
+        {
+          "title": "We arrange it",
+          "text": "We work with your healthcare provider on the strength and form you need, then arrange for your medicine to be made."
+        },
+        {
+          "title": "We deliver it",
+          "text": "We deliver it free anywhere in Calgary and Airdrie, or you can pick it up from us. Our pharmacist goes over how to use it."
+        }
+      ]
+    },
+    "reasons": {
+      "title": "Why patients arrange compounding through us",
+      "items": [
+        {
+          "title": "Made to fit the patient",
+          "text": "A different strength, a version without an ingredient you're allergic to, or a liquid for the child who treats every tablet like a personal insult."
+        },
+        {
+          "title": "Free delivery to your door",
+          "text": "Delivery is free anywhere in Calgary and Airdrie. No driving across the city to pick it up."
+        },
+        {
+          "title": "A pharmacist who explains it",
+          "text": "Patients say he takes the time to explain each medicine and its side effects. Ask him anything about yours."
+        },
+        {
+          "title": "Next to the family doctors",
+          "text": "We're at 30 Canada Olympic Common SW, next door to the family doctors."
+        }
+      ]
+    },
+    "prose": {
+      "title": "What is a compounding pharmacy?",
+      "paragraphs": [
+        "A compounding pharmacy makes a medicine for one patient, in a strength or form you can't buy ready-made. It might be a liquid for a child who can't swallow tablets, a strength the factory doesn't make, or a version without an ingredient you're allergic to.",
+        "Compounding starts with a prescription from your healthcare provider. We arrange the compounded medicine for you and deliver it, so you deal with one pharmacy from start to finish."
+      ],
+      "linkText": "Transfer your prescription to us",
+      "linkHref": "/#prescription"
+    }
+  },
+  "BlisterPage": {
+    "metaTitle": "Medication Blister Packs | Olympic Park Community Pharmacy",
+    "metaDescription": "Medication blister packs from your Calgary pharmacy. Every dose sorted by date and time, then delivered free anywhere in Calgary and Airdrie.",
+    "badge": "Blister packs for chronic medication",
+    "title": "Medication blister packs in Calgary, delivered free",
+    "subTitle": "Taking several medicines? We sort them into blister packs, clearly labelled by date and time, so each dose is ready when you need it. Then we deliver them free anywhere in Calgary and Airdrie.",
+    "proofLine": "5.0 stars on Google from 30+ reviews.",
+    "proofQuote": "“…always call ahead of time when my prescriptions are close to needing a refill.”",
+    "ctaCall": "Call (403) 900-5553",
+    "ctaSecondary": "Transfer your prescription",
+    "areaLine": "At 30 Canada Olympic Common SW, Calgary. Order by 2pm for free same-day delivery anywhere in Calgary and Airdrie.",
+    "quotesTitle": "What patients say",
+    "quotes": [
+      "“Pramod has been helping me with great follow ups with the specialists, and my family Dr.”",
+      "“He takes his time to explain what the medications are for and their side effects”",
+      "“Amazing service! Very reliable!”"
+    ],
+    "quoteSource": "Google review",
+    "faqTitle": "Questions about blister packs",
+    "faqs": [
+      {
+        "q": "How much do blister packs cost?",
+        "a": "Call us at (403) 900-5553 and ask about the cost for your medicines. Delivery is free anywhere in Calgary and Airdrie."
+      },
+      {
+        "q": "Who are blister packs for?",
+        "a": "Anyone taking several medicines at different times of day. They suit medicines you refill every month or every three months, such as blood pressure or diabetes medicines. They also help caregivers who manage medicines for someone else."
+      },
+      {
+        "q": "Can I move my blister packs from another pharmacy?",
+        "a": "Yes. Fill in our transfer form and we'll contact your old pharmacy for you. We'll let you know when your medication is ready."
+      },
+      {
+        "q": "Can you deliver my blister packs?",
+        "a": "Yes. Delivery is free anywhere in Calgary and Airdrie. Order by 2pm for same-day delivery."
+      },
+      {
+        "q": "Will my insurance cover blister packs?",
+        "a": "It depends on your plan. We work directly with many major insurance providers. Call us and we'll help you check your coverage."
+      },
+      {
+        "q": "Can I ask the pharmacist about what's in my pack?",
+        "a": "Yes. Call or drop in and ask Pramod. Patients say he takes the time to explain what each medicine is for and its side effects."
+      }
+    ],
+    "finalTitle": "Done sorting pills on a Sunday night?",
+    "finalText": "Call us or transfer your prescriptions. We'll sort your medicines into blister packs and bring them to your door.",
+    "hours": "Monday to Friday 9am - 7pm, Saturday 10am - 4pm, Sunday 10am - 2pm",
+    "crossLinkText": "Just need your prescriptions delivered? Free same-day delivery in Calgary and Airdrie",
+    "crossLinkHref": "/services/prescription-delivery",
+    "steps": {
+      "title": "How blister packs work with us",
+      "items": [
+        {
+          "title": "Get us your prescriptions",
+          "text": "Already filled somewhere else? Send us the transfer form and we'll contact your old pharmacy for you. If you see one of the family doctors next door, your prescription prints straight at our pharmacy."
+        },
+        {
+          "title": "We sort your medicines",
+          "text": "We sort your medicines into blister packs, clearly labelled by date and time. Each bubble holds what you take at that time of day."
+        },
+        {
+          "title": "We deliver them",
+          "text": "Order by 2pm for free same-day delivery anywhere in Calgary and Airdrie, or pick them up from us."
+        }
+      ]
+    },
+    "reasons": {
+      "title": "Why patients get their blister packs from us",
+      "items": [
+        {
+          "title": "Every dose, sorted for you",
+          "text": "No more weekly pill-organiser session at the kitchen table. Each bubble is labelled with the date and time, so an empty one tells you that dose is taken."
+        },
+        {
+          "title": "Refills that don't sneak up on you",
+          "text": "One patient says we “always call ahead of time when my prescriptions are close to needing a refill.” Nobody likes finding the last pill on a Sunday."
+        },
+        {
+          "title": "Free delivery to your door",
+          "text": "Order by 2pm for same-day delivery anywhere in Calgary and Airdrie. No driving across the city to pick up your packs."
+        },
+        {
+          "title": "A pharmacist who explains each medicine",
+          "text": "Patients say Pramod takes the time to explain what each medicine is for and its side effects. Ask him about anything in your pack."
+        }
+      ]
+    },
+    "prose": {
+      "title": "What is a medication blister pack?",
+      "paragraphs": [
+        "A medication blister pack is a card of sealed plastic bubbles, one for each time of day you take your medicines. Each bubble holds every pill for that time and is labelled with the date and time. You push the pills out through the backing when it's time to take them.",
+        "Pharmacies also call it compliance packaging or bubble packing. It helps most when you take several medicines at different times of day, or when you look after someone who does.",
+        "We pack yours from your current prescriptions. If they're at another pharmacy, transfer them to us and we'll make the call for you."
+      ],
+      "linkText": "Transfer your prescription to us",
+      "linkHref": "/#prescription"
+    }
+  },
   "TravelPage": {
     "metaTitle": "Travel Vaccines Calgary | Olympic Park Community Pharmacy",
     "metaDescription": "Travel vaccines and travel consultations in Calgary. We stock every travel vaccine except yellow fever, check your record and can prescribe what to carry.",
     "badge": "Travel consultations",
     "title": "Travel vaccines and travel consultations in Calgary",
     "subTitle": "Tell us where you're going. We check your vaccination record, recommend the vaccines for your trip, and can prescribe medicine to take with you. We stock every travel vaccine except yellow fever.",
-    "proofLine": "5.0 stars on Google from 31 reviews.",
+    "proofLine": "5.0 stars on Google from 30+ reviews.",
     "proofQuote": "“He takes the time to clearly explain the purpose of each medication and discuss any potential side effects.”",
     "ctaCall": "Call (403) 900-5553",
     "ctaSecondary": "Book a travel consultation",
@@ -479,5 +678,107 @@
       "linkText": "Book a travel consultation",
       "linkHref": "BOOKING_LINK"
     }
+  },
+  "TransferPage": {
+  "metaTitle": "Prescription Transfer | Olympic Park Community Pharmacy",
+  "metaDescription": "Switching pharmacies in Calgary? Fill in one form and we contact your old pharmacy for you. Free same-day delivery in Calgary and Airdrie.",
+  "badge": "Prescription transfer",
+  "title": "Prescription transfer in Calgary, handled for you",
+  "subTitle": "Switching pharmacies? Fill in one short form. We contact your old pharmacy for you and let you know when your medication is ready.",
+  "proofLine": "5.0 stars on Google from 30+ reviews.",
+  "proofQuote": "“made the process of transferring my prescription so easy and accessible!!”",
+  "ctaCall": "Call (403) 900-5553",
+  "ctaSecondary": "Transfer your prescription",
+  "areaLine": "At 30 Canada Olympic Common SW, Calgary. Order by 2pm for free same-day delivery anywhere in Calgary and Airdrie.",
+  "quotesTitle": "What patients who switched say",
+  "quotes": [
+    "“they have helped me transfer my prescriptions from my old pharmacy, helped me access my student pharmaceutical coverage, and always call ahead of time when my prescriptions are close to needing a refill.”",
+    "“super fast turnaround time. Great convenience with family doctors next door”",
+    "“Pramod is very compassionate and helpful. I will always visit his pharmacy for my prescriptions”"
+  ],
+  "quoteSource": "Google review",
+  "faqTitle": "Questions about transferring a prescription",
+  "faqs": [
+    {
+      "q": "Do I need to call my old pharmacy?",
+      "a": "No. Our team contacts your pharmacy on your behalf. You only fill in the form."
+    },
+    {
+      "q": "What do I need to transfer a prescription?",
+      "a": "Your name, phone number, email and date of birth. Then your current pharmacy's name and phone number, and the medicines you want moved."
+    },
+    {
+      "q": "Can I transfer prescription refills to another pharmacy?",
+      "a": "Yes. That's what a transfer is. Your refills move from your old pharmacy to us, and we fill them from then on."
+    },
+    {
+      "q": "Can I transfer a prescription for a controlled medicine?",
+      "a": "Yes, within a time limit. The transfer has to happen within two years of the date a pharmacy first received the prescription. That's a federal rule, explained by the Alberta College of Pharmacy."
+    },
+    {
+      "q": "How long does a transfer take?",
+      "a": "It depends on how quickly your old pharmacy replies. We'll let you know when your medication is ready."
+    },
+    {
+      "q": "Will my insurance still work?",
+      "a": "It depends on your plan. We work directly with many major insurance providers. Call us and we'll help you check your coverage."
+    },
+    {
+      "q": "Is delivery free after I switch?",
+      "a": "Yes. Delivery is free anywhere in Calgary and Airdrie. Order by 2pm for same-day delivery."
+    }
+  ],
+  "finalTitle": "Switch pharmacies without the awkward phone call",
+  "finalText": "Fill in the transfer form or call us. We'll contact your old pharmacy and let you know when your medication is ready.",
+  "hours": "Monday to Friday 9am - 7pm, Saturday 10am - 4pm, Sunday 10am - 2pm",
+  "crossLinkText": "Taking several medicines? We can sort them into blister packs",
+  "crossLinkHref": "/services/blister-packs",
+  "steps": {
+    "title": "How a prescription transfer works",
+    "items": [
+      {
+        "title": "Fill in the form",
+        "text": "Tell us who you are, which pharmacy has your prescriptions now, and which medicines you want moved."
+      },
+      {
+        "title": "We contact your old pharmacy",
+        "text": "Our team contacts your pharmacy on your behalf. You never have to explain to them why you're leaving."
+      },
+      {
+        "title": "We let you know",
+        "text": "We'll let you know when your medication is ready. Pick it up, or order by 2pm for free same-day delivery anywhere in Calgary and Airdrie."
+      }
+    ]
+  },
+  "reasons": {
+    "title": "Why patients switch to us",
+    "items": [
+      {
+        "title": "Next to the family doctors",
+        "text": "If you see one of the family doctors next door, your prescription prints straight at our pharmacy. No paper to carry over."
+      },
+      {
+        "title": "Free delivery to your door",
+        "text": "Order by 2pm for same-day delivery anywhere in Calgary and Airdrie. No driving across the city for a refill."
+      },
+      {
+        "title": "Refills that don't sneak up on you",
+        "text": "One patient who switched says we “always call ahead of time when my prescriptions are close to needing a refill.”"
+      },
+      {
+        "title": "A pharmacist who explains each medicine",
+        "text": "Patients say Pramod takes the time to explain what each medicine is for and its side effects. Bring him your questions."
+      }
+    ]
+  },
+  "prose": {
+    "title": "How to transfer a prescription to another pharmacy",
+    "paragraphs": [
+      "To transfer a prescription, ask the pharmacy you're moving to. You give the new pharmacy your details and the name of your old pharmacy. The new pharmacy contacts the old one and moves your prescription across.",
+      "With us, that's the form on this page. Fill it in, and we'll call your old pharmacy and let you know when your medication is ready."
+    ],
+    "linkText": "Fill in the transfer form",
+    "linkHref": "#prescription"
   }
+}
 }

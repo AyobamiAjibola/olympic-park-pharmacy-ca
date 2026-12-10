@@ -94,6 +94,7 @@
       "services": [
         {
           "title": "Compounding",
+          "link": "/services/compounding",
           "desc": "Bawat pasyente ay may natatanging pangangailangan sa kalusugan, at minsan ay hindi angkop ang mga karaniwang gamot. Nakikipagtulungan kami sa iyong healthcare provider upang maayos ang compounded na gamot sa customized na lakas, anyo o kombinasyon na maaaring hindi mabibili sa karaniwang tindahan, at ihahatid namin ito sa iyo. Lalo itong nakakatulong sa mga batang nahihirapang lumunok ng tableta, mga pasyenteng nangangailangan ng allergy-friendly na formulation, mga taong may partikular na dosage, at sinumang may chronic na kondisyon. Gagabayan at susuportahan ka ng aming pharmacist sa buong panahon ng iyong paggamot.",
           "short_desc": "Inaayos namin ang personalized na mga gamot na angkop sa iyong pangangailangan sa kalusugan, at ihahatid namin ito sa iyo."
         },
@@ -125,6 +126,7 @@
 
         {
           "title": "Compliance Packaging",
+          "link": "/services/blister-packs",
           "desc": "Ang pag-manage ng maraming gamot ay maaaring maging nakakalito, lalo na para sa mga pasyenteng umiinom ng iba’t ibang prescriptions sa magkakaibang oras ng araw. Ang aming compliance packaging service ay idinisenyo upang gawing mas simple ang medication management sa pamamagitan ng pag-aayos ng iyong mga gamot sa malinaw na label at madaling sundang packaging ayon sa petsa at oras. Nakakatulong ito upang mabawasan ang missed doses, medication errors, at kalituhan sa pag-inom ng gamot. Ang compliance packaging ay partikular na kapaki-pakinabang para sa seniors, mga taong may chronic conditions, caregivers, at mga pasyenteng may komplikadong medication routines.",
           "short_desc": "Organisadong medication packaging na tumutulong sa iyong inumin ang iyong mga gamot nang tama at nasa tamang schedule."
         },
