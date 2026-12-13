@@ -68,9 +68,9 @@ export default function TransferForm({ loading, setLoading, status, setStatus }:
       >
         <div className="mx-auto mb-12 max-w-3xl text-center">
 
-          <span className="mt-5 text-2xl tracking-tight text-main md:text-4xl">
+          <h2 data-section-heading className="inline mt-5 text-2xl tracking-tight text-main md:text-4xl">
             {t("HomePage.switchPharmacy.title")}
-          </span>
+          </h2>
 
           <p className="mt-4 text-lg leading-relaxed text-gray-600 font-light">
             {t("HomePage.switchPharmacy.subTitle")}

@@ -1,5 +1,5 @@
 import { createPortal } from "react-dom";
-import { origin, pages, pharmacy, notFound, thankYou, servicePages } from "./seo/pages.js";
+import { origin, pages, pharmacy, servicesCollection, notFound, thankYou, servicePages } from "./seo/pages.js";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
 import { Toaster as Sonner } from "@/components/ui/sonner";
@@ -33,6 +33,8 @@ function RouteHead() {
       <meta name="description" content={meta.description} />
       <meta property="og:title" content={meta.title} />
       <meta property="og:description" content={meta.description} />
+      {indexable && <meta property="og:url" content={origin + path} />}
+      {path === "/services" && createPortal(<script type="application/ld+json">{JSON.stringify(servicesCollection)}</script>, document.head)}
       {indexable && <link rel="canonical" href={origin + path} />}
       {(indexable || path === "/thank-you") && !Object.hasOwn(servicePages, path) && (
         <meta name="keywords" content="Olympic Park Community Pharmacy, pharmacy, prescription refill, Calgary pharmacy, medication review" />

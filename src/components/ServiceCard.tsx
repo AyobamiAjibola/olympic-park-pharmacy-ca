@@ -50,6 +50,7 @@ export default function ServiceCard({ isServicePage=false, index, title, short_d
     const { t } = useTranslation();
     const [isService, setIsService] = useState<boolean>(false);
     
+    const Heading = isServicePage ? "h2" : "h3";
     const fullPageLink = link && (
         <Link to={link} className="mt-4 text-sm font-medium text-main underline underline-offset-4">
             {t("HomePage.services.learnMore")}
@@ -70,9 +71,9 @@ export default function ServiceCard({ isServicePage=false, index, title, short_d
                         {servicesIcons[index]}
                     </div>
 
-                    <h3 className="text-xl font-bold text-slate-950 text-left">
+                    <Heading data-section-heading className="text-xl font-bold text-slate-950 text-left">
                         {title}
-                    </h3>
+                    </Heading>
 
                     <p className="mt-3 flex-1 text-sm leading-relaxed text-slate-600 text-left">
                         {isServicePage ? `${desc.slice(0, 200)}...` : short_desc}

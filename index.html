@@ -1,27 +1,39 @@
 <!doctype html>
 <html lang="en">
   <head>
+    <meta charset="UTF-8" />
     <!-- Google Tag Manager -->
-    <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-    })(window,document,'script','dataLayer','GTM-5CSCC24Z');</script>
+    <script>
+      (() => {
+        const events = ["pointerdown", "keydown", "scroll", "click"];
+        function loadTagManager() {
+          for (const event of events) window.removeEventListener(event, loadTagManager, true);
+          window.dataLayer = window.dataLayer || [];
+          window.dataLayer.push({"gtm.start": Date.now(), event: "gtm.js"});
+          const script = document.createElement("script");
+          script.async = true;
+          script.src = "https://www.googletagmanager.com/gtm.js?id=GTM-5CSCC24Z";
+          document.head.appendChild(script);
+        }
+        if (["/", "/services", "/services/"].includes(location.pathname)) {
+          for (const event of events) {
+            window.addEventListener(event, loadTagManager, {capture: true, passive: true});
+          }
+        } else {
+          loadTagManager();
+        }
+      })();
+    </script>
     <!-- End Google Tag Manager -->
 
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.ico" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="color-scheme" content="light" /> 
     <meta
       property="og:image"
-      content="https://olympicparkpharmacy.ca/og-image.png"
+      content="https://www.olympicparkpharmacy.ca/og-pharmacy.png"
     />
 
-    <meta
-      property="og:url"
-      content="https://olympicparkpharmacy.ca"
-    />
 
     <meta property="og:type" content="website" />
 

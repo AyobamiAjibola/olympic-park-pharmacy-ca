@@ -13,15 +13,13 @@ import "swiper/css/navigation";
 import { Navigation, Keyboard } from "swiper/modules";
 import { motion } from "framer-motion";
 import { Button } from '@/components/ui/button';
-import { useNavigate } from 'react-router-dom';
+import { Link, useNavigate } from 'react-router-dom';
 import { directionsUrl, location, mapUrl, open_mon_fri, open_sat, open_sun, pharmEmail, pharmFax, pharmPhone, pharmWhatsApp, province } from '@/constant/helper';
 import ServiceCard from '@/components/ServiceCard';
 import { useTranslation } from "react-i18next";
 import { useEffect, useState } from 'react';
 import TransferForm from "@/components/TransferForm";
 import { useFormFeedback } from "@/components/useFormFeedback";
-import { addDoc, collection, getDocs, query, serverTimestamp, where } from 'firebase/firestore';
-import { db } from '@/firebase';
 
 type WhyChooseItem = {
   title: string;
@@ -70,6 +68,7 @@ const Index = () => {
           
           return;
         }
+        const { db, addDoc, collection, getDocs, query, serverTimestamp, where } = await import("@/firebase");
         const newsletterCollection = collection(db, 'newsletter');
         const q = query(newsletterCollection, where('email', '==', email.toLowerCase()));
 
@@ -125,7 +124,7 @@ const Index = () => {
               playsInline
               poster="/pharmacy-hero.webp"
               preload="none"
-              src={videoReady ? "/pharmacy_vid.mp4" : undefined}
+              src={videoReady ? "/pharmacy-hero.mp4" : undefined}
             />
 
             {/* Dark Overlay */}
@@ -164,10 +163,9 @@ const Index = () => {
                     {t("HomePage.hero.btnText1")}
                   </Button>
 
-                  <Button 
-                    onClick={()=>navigate('/contact')}
+                  <Button asChild
                     className="cursor-pointer py-6 rounded-xl border border-white/40 bg-white/10 px-6 font-medium text-white backdrop-blur-md transition hover:bg-white/20">
-                    {t("HomePage.hero.btnText2")}
+                    <Link to="/contact">{t("HomePage.hero.btnText2")}</Link>
                   </Button>
                 </div>
               </motion.div>
@@ -183,14 +181,16 @@ const Index = () => {
               className="mx-auto max-w-7xl"
             >
               <div className="mx-auto mb-10 max-w-3xl text-center">
-                <span className="mt-5 text-2xl tracking-tight text-main md:text-4xl">
+                <h2 data-section-heading className="inline mt-5 text-2xl tracking-tight text-main md:text-4xl">
                   {t("HomePage.chooseOlympic.title")} Olympic Park Community Pharmacy
-                </span>
+                </h2>
               </div>
               <div className="grid items-start gap-6 lg:grid-cols-[0.9fr_1.1fr]">
                 <div className="relative">
                   <img
-                    src="/choose.webp"
+                    src="/pharmacist-at-pharmacy-counter.webp"
+                    width={1200}
+                    height={1200}
                     loading="lazy"
                     decoding="async"
                     alt="Pharmacist helping a customer at a pharmacy counter"
@@ -228,9 +228,9 @@ const Index = () => {
           <section className="bg-white lg:px-12 px-5 md:px-8 md:pt-16 md:pb-16 pt-16 pb-8">
             <div className="mx-auto max-w-7xl">
               <div className="text-center">
-                <span className="mt-5 text-2xl tracking-tight text-main md:text-4xl">
+                <h2 data-section-heading className="inline mt-5 text-2xl tracking-tight text-main md:text-4xl">
                   {t("HomePage.services.title")}
-                </span>
+                </h2>
                 <p className="mt-4 text-lg font-light leading-relaxed text-gray-600">
                   {t("HomePage.services.subTitle")}
                 </p>
@@ -272,11 +272,10 @@ const Index = () => {
               </div>
             </div>
 
-            <Button
-              onClick={()=>navigate('/services')}
+            <Button asChild
               className="bg-main px-6 py-6 md:mt-8 font-semibold text-white shadow-lg cursor-pointer transition hover:bg-main-light"
             >
-              {t("HomePage.services.btnText")}
+              <Link to="/services">{t("HomePage.services.btnText")}</Link>
             </Button>
           </section>
 
@@ -343,7 +342,7 @@ const Index = () => {
               </div>
 
               <div className="shadow-md border border-accent-grey bg-linear-to-br from-blue-50 to-blue-100 rounded-2xl p-8">
-                <h3 className="text-xl font-bold mb-4 text-left" style={{ color: '#205090' }}>{t("map.title")}</h3>
+                <h2 data-section-heading className="text-xl font-bold mb-4 text-left" style={{ color: '#205090' }}>{t("map.title")}</h2>
                 <div className="space-y-3">
                   <div className="flex items-start gap-3">
                     <MapPin className="w-5 h-5 text-main mt-1" />
@@ -405,6 +404,8 @@ const Index = () => {
         >
           <img
             src='/whatsapp.svg'
+            width={112}
+            height={112}
             alt="chat on whatsapp"
             className='h-28 w-28'
           />

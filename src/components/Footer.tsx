@@ -32,6 +32,10 @@ export function Footer() {
             <div className="bg-white rounded-2xl p-1">
               <img
                 src="/logo.webp"
+                width={240}
+                height={160}
+                loading="lazy"
+                decoding="async"
                 alt="Olympic Park Community Pharmacy logo"
                 className="w-14 h-14 object-contain"
               />
@@ -51,15 +55,8 @@ export function Footer() {
           <div className="mt-2">
             <p className="max-w-md text-blue-100 text-sm leading-normal text-left">
               {t("footer.text3")} {" "}
-              <span 
-                onClick={() => {
-                  window.open(
-                    "https://abpharmacy.ca/wp-content/uploads/Poster_PatientConcerns.pdf",
-                    "_blank",
-                    "noopener,noreferrer"
-                  );
-                }}
-                className="font-bold underline cursor-pointer">{t("footer.text4")}</span>
+              <a href="https://abpharmacy.ca/wp-content/uploads/Poster_PatientConcerns.pdf" target="_blank" rel="noopener noreferrer"
+                className="font-bold underline cursor-pointer">{t("footer.text4")}</a>
               {" "} {t("footer.text5")}
             </p>
           </div>

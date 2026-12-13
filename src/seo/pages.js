@@ -72,6 +72,7 @@ export const pharmacy = {
   url: origin + "/",
   telephone: "+1-403-900-5553",
   email: "info@olympicparkpharmacy.ca",
+  sameAs: ["https://www.instagram.com/olympicparkpharmacy/"],
   logo: origin + "/logo.webp",
   address: {
     "@type": "PostalAddress",
@@ -107,3 +108,18 @@ export function serviceSchemas(copy, page) {
     },
   ];
 }
+
+export const servicesCollection = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  url: origin + "/services",
+  name: pages["/services"].title,
+  publisher: { "@id": pharmacy["@id"] },
+  mainEntity: {
+    "@type": "ItemList",
+    itemListElement: en.HomePage.services.services.filter(service => service.link)
+      .map((service, index) => ({
+        "@type": "ListItem", position: index + 1, name: service.title, url: origin + service.link,
+      })),
+  },
+};

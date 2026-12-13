@@ -1,7 +1,7 @@
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 import en from "../src/locales/en.json" with { type: "json" };
-import { pages, pharmacy, servicePages, serviceSchemas, thankYou, notFound } from "../src/seo/pages.js";
+import { pages, pharmacy, servicesCollection, servicePages, serviceSchemas, thankYou, notFound } from "../src/seo/pages.js";
 
 const shell = await readFile("dist/index.html", "utf8");
 const sitemap = await readFile("dist/sitemap.xml", "utf8");
@@ -21,7 +21,9 @@ async function writePage(file, meta, address) {
     address ? `<link data-initial-indexing rel="canonical" href="${escape(address.href)}">` :
       '<meta data-initial-indexing name="robots" content="noindex">',
   ];
+  if (address) tags.push(`<meta data-initial-indexing property="og:url" content="${escape(address.href)}">`);
   const schemas = [pharmacy];
+  if (address?.pathname === "/services") schemas.push(servicesCollection);
   const service = address && servicePages[address.pathname];
   if (service) schemas.push(...serviceSchemas(en[service], service));
   for (const schema of schemas) {

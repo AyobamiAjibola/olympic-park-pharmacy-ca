@@ -43,6 +43,8 @@ const Navbar = () => {
         <NavLink to="/" className="flex items-center">
           <img
             src="/logo.webp"
+            width={240}
+            height={160}
             alt="Olympic Park Community Pharmacy logo"
             className="w-20 h-20 md:w-10 md:h-10 lg:w-20 lg:h-20 object-contain"
           />
