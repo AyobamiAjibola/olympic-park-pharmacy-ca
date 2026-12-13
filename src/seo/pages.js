@@ -12,7 +12,7 @@ export const servicePages = {
 export const pages = {
   "/": {
     title: "Pharmacy in Calgary | Olympic Park Community Pharmacy",
-    description: "Your Calgary pharmacy near Canada Olympic Park. Prescriptions and refills, free same-day delivery, blister packs, travel vaccines and pharmacist consultations.",
+    description: "Pharmacy in Calgary near Canada Olympic Park, open 7 days. Prescriptions, blister packs, travel vaccines, and free same-day delivery in Calgary and Airdrie.",
   },
   "/about": {
     title: "About Us | Olympic Park Community Pharmacy, Calgary",

@@ -11,6 +11,7 @@
   },
   "HomePage": {
     "hero": {
+      "heading": "Votre pharmacie à Calgary, ouverte 7 jours sur 7",
       "badge": "Pharmacie communautaire de confiance",
       "title": "Bienvenue",
       "subText": "Nous rendons les soins pharmaceutiques simples, accessibles et fiables. Que vous ayez besoin d’ordonnances, de conseils sur les médicaments ou d’un soutien pharmaceutique quotidien, notre équipe est là pour vous aider.",
@@ -89,6 +90,8 @@
       }
     },
     "services": {
+      "learnMore": "Voir la page {{service}}",
+      "readMore": "En savoir plus sur {{service}}",
       "title": "Nos services",
       "subTitle": "Des services pharmaceutiques utiles conçus selon vos besoins de santé.",
       "services": [
@@ -168,6 +171,7 @@
     "btnText": "Obtenir l’itinéraire"
   },
   "footer": {
+    "posterLink": "Consultez l'affiche sur les préoccupations des patients de l'Ordre des pharmaciens de l'Alberta",
     "text1": "Prendre soin de votre santé, près de chez vous.",
     "text2": "Le titulaire de permis est tenu de fournir, à la demande d’un patient, le nom et le numéro de permis d’exercice de tout membre réglementé qui fournit un service pharmaceutique au patient ou qui exerce la pharmacie à l’égard de ce patient.",
     "text3": "Cliquez",

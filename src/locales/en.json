@@ -11,6 +11,7 @@
     },
     "HomePage": {
         "hero": {
+            "heading": "Your Calgary Pharmacy, Open 7 Days",
             "badge": "Trusted Community Pharmacy",
             "title": "Welcome to",
             "subText": "We make pharmacy care simple, accessible, and dependable. Whether you need prescriptions, medication guidance, or everyday pharmacy support, our team is here to help.",
@@ -83,9 +84,10 @@
             }
         },
         "services": {
+            "readMore": "Read more about {{service}}",
             "title": "Our Services",
             "subTitle": "Helpful pharmacy services designed around your health needs.",
-            "learnMore": "See the full page",
+            "learnMore": "See the {{service}} page",
             "services": [
                 {
                     "title": "Compounding",
@@ -173,6 +175,7 @@
         "btnText": "Get Directions"
     },
     "footer": {
+        "posterLink": "View the Alberta College of Pharmacy's Patient Concerns poster",
         "text1": "Caring for your health, close to home.",
         "text2": "The licensee is required to provide, on the request of a patient, the name and practice permit number of any regulated member who provides a pharmacy service to the patient or who engages in the practice of pharmacy with respect to a patient",
         "text3": "Click",

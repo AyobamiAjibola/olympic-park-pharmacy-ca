@@ -53,7 +53,7 @@ export default function ServiceCard({ isServicePage=false, index, title, short_d
     const Heading = isServicePage ? "h2" : "h3";
     const fullPageLink = link && (
         <Link to={link} className="mt-4 text-sm font-medium text-main underline underline-offset-4">
-            {t("HomePage.services.learnMore")}
+            {t("HomePage.services.learnMore", { service: title })}
         </Link>
     );
 
@@ -84,9 +84,9 @@ export default function ServiceCard({ isServicePage=false, index, title, short_d
                     {isServicePage && 
                         <Button 
                             onClick={()=>setIsService(true)}
-                            className="mt-6 bg-transparent text-main border border-main py-6 px-4 hover:bg-main hover:text-white cursor-pointer"
+                            className="mt-6 h-auto whitespace-normal bg-transparent text-main border border-main py-6 px-4 hover:bg-main hover:text-white cursor-pointer"
                         >
-                            Read More
+                            {t("HomePage.services.readMore", { service: title })}
                         </Button>
                     }
                 </div>

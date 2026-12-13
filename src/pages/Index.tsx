@@ -144,7 +144,7 @@ const Index = () => {
                 </span>
 
                 <h1 data-hero-heading className="block text-white text-4xl mt-6 font-bold leading-tight sm:text-5xl md:text-6xl text-left">
-                  {t("HomePage.hero.title")} Olympic Park <br className="hidden md:block" /> Community Pharmacy
+                  {t("HomePage.hero.heading")}
                 </h1>
 
                 <p className="mt-6 text-lg leading-tight text-white md:text-xl text-left md:max-w-2xl font-normal">

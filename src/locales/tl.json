@@ -11,6 +11,7 @@
   },
   "HomePage": {
     "hero": {
+      "heading": "Ang Inyong Parmasya sa Calgary, Bukas 7 Araw",
       "badge": "Pinagkakatiwalaang Parmasyang Pangkomunidad",
       "title": "Maligayang Pagdating",
       "subText": "Ginagawa naming simple, accessible, at maaasahan ang pangangalagang pangparmasya. Kailangan mo man ng reseta, gabay sa gamot, o pang-araw-araw na suporta sa parmasya, narito ang aming koponan upang tumulong.",
@@ -89,6 +90,8 @@
       }
     },
     "services": {
+      "learnMore": "Tingnan ang pahina ng {{service}}",
+      "readMore": "Magbasa pa tungkol sa {{service}}",
       "title": "Aming Mga Serbisyo",
       "subTitle": "Mga kapaki-pakinabang na serbisyong pangparmasya na idinisenyo para sa iyong pangangailangang pangkalusugan.",
       "services": [
@@ -172,6 +175,7 @@
     "btnText": "Kumuha ng Direksyon"
   },
   "footer": {
+    "posterLink": "Tingnan ang poster ng Alberta College of Pharmacy tungkol sa mga alalahanin ng pasyente",
     "text1": "Pag-aalaga sa iyong kalusugan, malapit sa tahanan.",
     "text2": "Kinakailangang ibigay ng may hawak ng lisensya, kapag hiniling ng isang pasyente, ang pangalan at numero ng permit sa pagsasanay ng sinumang rehistradong propesyonal na nagbibigay ng serbisyong parmasyutiko sa pasyente o nagsasagawa ng propesyon ng parmasya kaugnay ng pasyente.",
     "text3": "I-click",

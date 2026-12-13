@@ -54,10 +54,8 @@ export function Footer() {
           </p>
           <div className="mt-2">
             <p className="max-w-md text-blue-100 text-sm leading-normal text-left">
-              {t("footer.text3")} {" "}
               <a href="https://abpharmacy.ca/wp-content/uploads/Poster_PatientConcerns.pdf" target="_blank" rel="noopener noreferrer"
-                className="font-bold underline cursor-pointer">{t("footer.text4")}</a>
-              {" "} {t("footer.text5")}
+                className="font-bold underline cursor-pointer">{t("footer.posterLink")}</a>
             </p>
           </div>
         </div>
