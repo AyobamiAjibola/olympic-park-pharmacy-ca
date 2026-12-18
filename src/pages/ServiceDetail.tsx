@@ -1,4 +1,4 @@
-import { ChevronDown, Clock, MapPin, MessageCircle, Pill, Quote, Stethoscope, Syringe, Truck } from "lucide-react";
+import { ChevronDown, Clock, MapPin, MessageCircle, Pill, Quote, Stethoscope, Syringe, Truck, Users } from "lucide-react";
 import { createPortal } from "react-dom";
 import { serviceSchemas } from "@/seo/pages.js";
 import { useTranslation } from "react-i18next";
@@ -14,6 +14,7 @@ const reasonIcons = {
   TransferPage: [Stethoscope, Truck, Clock, MessageCircle],
   DeliveryPage: [Truck, Clock, Stethoscope, MessageCircle],
   TravelPage: [Syringe, Pill, MessageCircle, MapPin],
+  FluShotPage: [Syringe, Users, MessageCircle, MapPin],
   CompoundingPage: [Pill, Truck, MessageCircle, MapPin],
   BlisterPage: [Pill, Clock, Truck, MessageCircle],
 };
@@ -22,6 +23,7 @@ const primaryAction = {
   TransferPage: "transfer",
   DeliveryPage: "call",
   TravelPage: "book",
+  FluShotPage: "book",
   CompoundingPage: "call",
   BlisterPage: "call",
 } as const;

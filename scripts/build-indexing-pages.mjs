@@ -32,7 +32,11 @@ async function writePage(file, meta, address) {
   if (address?.pathname === "/") {
     tags.push('<link rel="preload" as="image" href="/pharmacy-hero.webp" fetchpriority="high">');
   }
-  const html = shell.replace("</head>", () => tags.join("\n    ") + "\n  </head>");
+  // React replaces the initial heading when it mounts the service page.
+  const template = service === "FluShotPage"
+    ? shell.replace('<div id="root"></div>', () => `<div id="root"><h1>${escape(en[service].title)}</h1></div>`)
+    : shell;
+  const html = template.replace("</head>", () => tags.join("\n    ") + "\n  </head>");
   await mkdir(dirname(file), { recursive: true });
   await writeFile(file, html);
   if (address?.pathname === "/") await writeFile("dist/index.html", html);

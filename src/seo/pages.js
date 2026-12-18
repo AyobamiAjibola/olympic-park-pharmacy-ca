@@ -5,6 +5,7 @@ export const servicePages = {
   "/services/prescription-transfer": "TransferPage",
   "/services/prescription-delivery": "DeliveryPage",
   "/services/travel-vaccines": "TravelPage",
+  "/services/flu-shots": "FluShotPage",
   "/services/compounding": "CompoundingPage",
   "/services/blister-packs": "BlisterPage",
 };
@@ -96,7 +97,7 @@ export function serviceSchemas(copy, page) {
       "@type": "Service",
       name: copy.title,
       provider: { "@id": pharmacy["@id"] },
-      areaServed: (page === "TravelPage" ? ["Calgary"] : ["Calgary", "Airdrie"]).map(name => ({ "@type": "City", name })),
+      areaServed: (page === "TravelPage" || page === "FluShotPage" ? ["Calgary"] : ["Calgary", "Airdrie"]).map(name => ({ "@type": "City", name })),
       ...(page === "DeliveryPage" && { offers: { "@type": "Offer", price: "0", priceCurrency: "CAD" } }),
     },
     {

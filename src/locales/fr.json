@@ -150,6 +150,7 @@
         },
         {
           "title": "Vaccinations et vaccins contre la grippe",
+          "link": "/services/flu-shots",
           "desc": "Les vaccinations sont l’un des moyens les plus efficaces de vous protéger, ainsi que votre famille et votre communauté, contre les maladies évitables. Notre pharmacie offre divers services de vaccination et d’immunisation, incluant les vaccins contre la grippe saisonnière, les immunisations de routine et certains vaccins de voyage administrés par des professionnels qualifiés dans un environnement sécuritaire et pratique. Les immunisations jouent un rôle essentiel dans la réduction de la propagation des maladies infectieuses et dans la protection de la santé publique.",
           "short_desc": "Protégez-vous et votre famille grâce à notre gamme de vaccins, incluant les vaccins contre la grippe saisonnière et autres services d’immunisation."
         }

@@ -153,6 +153,7 @@
                 },
                 {
                     "title": "Vaccinations and Flu Shots",
+                    "link": "/services/flu-shots",
                     "desc": "Vaccinations are one of the most effective ways to protect yourself, your family, and your community from preventable illnesses. Our pharmacy offers a variety of vaccination and immunization services, including seasonal flu shots, routine immunizations, and select travel vaccines administered by trained healthcare professionals in a safe and convenient environment. Immunizations play a critical role in reducing the spread of infectious diseases, lowering the risk of serious complications, and supporting long-term public health. Annual flu shots, for example, can help reduce the severity of illness, protect vulnerable individuals, and minimize disruptions to daily life during flu season. Our pharmacy makes staying up to date with recommended vaccines simple and accessible, helping patients receive timely protection without lengthy appointments or wait times. We are committed to promoting preventive healthcare and helping our community stay healthy year-round.",
                     "short_desc":
                     "Protect yourself and your family with our range of vaccinations, including seasonal flu shots and other immunization services."
@@ -590,6 +591,104 @@
       ],
       "linkText": "Transfer your prescription to us",
       "linkHref": "/#prescription"
+    }
+  },
+  "FluShotPage": {
+    "metaTitle": "Flu Shot Calgary | Free at Olympic Park Community Pharmacy",
+    "metaDescription": "Get your free flu shot in Calgary at Olympic Park Community Pharmacy. For anyone 5 and older. Book online or call (403) 900-5553.",
+    "badge": "Flu shots",
+    "title": "Free flu shots in Calgary",
+    "subTitle": "The flu shot is free for Albertans. We give it to anyone 5 and older at 30 Canada Olympic Common SW. Book a time online or give us a call.",
+    "proofLine": "5.0 stars on Google from 30+ reviews.",
+    "proofQuote": "“Mr. Pramod was carefully ruling out any red flags to ensure that I received the most appropriate treatment and to help avoid an unnecessary emergency room visit.”",
+    "ctaCall": "Call (403) 900-5553",
+    "ctaSecondary": "Book your flu shot",
+    "areaLine": "At 30 Canada Olympic Common SW, Calgary, next to the family doctors.",
+    "quotesTitle": "What patients say",
+    "quotes": [
+      "“He takes the time to clearly explain the purpose of each medication and discuss any potential side effects.”",
+      "“Mr. Pramod was carefully ruling out any red flags to ensure that I received the most appropriate treatment and to help avoid an unnecessary emergency room visit.”",
+      "“super fast turnaround time. Great convenience with family doctors next door”"
+    ],
+    "quoteSource": "Google review",
+    "faqTitle": "Questions about flu shots",
+    "faqs": [
+      {
+        "q": "Is the flu shot free in Alberta?",
+        "a": "Yes. The Government of Alberta makes the flu vaccine free of charge to all Albertans."
+      },
+      {
+        "q": "Can I get a flu shot at a pharmacy in Alberta?",
+        "a": "Yes, if you're 5 or older. Alberta lets pharmacies give the free flu shot to anyone 5 and older. For children under 5, book a public health clinic through Primary Care Alberta."
+      },
+      {
+        "q": "When are flu shots available in Alberta?",
+        "a": "Alberta's free flu shot program for 2026-27 started on October 19, 2026. Book online or call us to get yours."
+      },
+      {
+        "q": "Do I need a flu shot every year?",
+        "a": "Yes. Alberta recommends a flu shot every year for everyone 6 months and older."
+      },
+      {
+        "q": "How do I book a flu shot?",
+        "a": "Book online for a time that suits you. You can also call us at (403) 900-5553."
+      },
+      {
+        "q": "Can you deliver my prescriptions too?",
+        "a": "Yes. Delivery is free anywhere in Calgary and Airdrie. Order by 2pm for same-day delivery."
+      }
+    ],
+    "finalTitle": "Roll up a sleeve",
+    "finalText": "Book your free flu shot online or give us a call.",
+    "hours": "Monday to Friday 9am - 7pm, Saturday 10am - 4pm, Sunday 10am - 2pm",
+    "crossLinkText": "Need your prescriptions delivered? Free same-day delivery in Calgary and Airdrie",
+    "crossLinkHref": "/services/prescription-delivery",
+    "steps": {
+      "title": "How to book your flu shot in Calgary",
+      "items": [
+        {
+          "title": "Book a time",
+          "text": "Book online or call us, and pick a time that suits you."
+        },
+        {
+          "title": "Come in",
+          "text": "We're at 30 Canada Olympic Common SW, next door to the family doctors."
+        },
+        {
+          "title": "Get your shot",
+          "text": "Our pharmacist gives you the shot. Bring any questions about your medicines while you're here."
+        }
+      ]
+    },
+    "reasons": {
+      "title": "Why patients get their flu shot here",
+      "items": [
+        {
+          "title": "Free for Albertans",
+          "text": "Alberta pays for the flu shot, so it costs you nothing."
+        },
+        {
+          "title": "For the family, 5 and up",
+          "text": "Anyone 5 and older can get their flu shot here."
+        },
+        {
+          "title": "Time for your questions",
+          "text": "Reviews say he explains each medicine and its side effects. Your flu shot visit is a good time to ask about yours."
+        },
+        {
+          "title": "Next to the family doctors",
+          "text": "We're at 30 Canada Olympic Common SW, next door to the family doctors."
+        }
+      ]
+    },
+    "prose": {
+      "title": "This year's flu vaccine",
+      "paragraphs": [
+        "Alberta's free flu vaccine program for 2026-27 started on October 19, 2026. Alberta recommends a flu shot every year for everyone 6 months and older.",
+        "Pharmacies can give the free shot to anyone 5 and older. The shot is free, and so are the questions about the medicines you're already taking."
+      ],
+      "linkText": "Book your flu shot",
+      "linkHref": "BOOKING_LINK"
     }
   },
   "TravelPage": {
