@@ -15,6 +15,8 @@ const reasonIcons = {
   DeliveryPage: [Truck, Clock, Stethoscope, MessageCircle],
   TravelPage: [Syringe, Pill, MessageCircle, MapPin],
   FluShotPage: [Syringe, Users, MessageCircle, MapPin],
+  RsvPage: [Users, Syringe, MessageCircle, Stethoscope],
+  ShinglesPage: [MapPin, Stethoscope, MessageCircle, Truck],
   CompoundingPage: [Pill, Truck, MessageCircle, MapPin],
   BlisterPage: [Pill, Clock, Truck, MessageCircle],
 };
@@ -24,6 +26,8 @@ const primaryAction = {
   DeliveryPage: "call",
   TravelPage: "book",
   FluShotPage: "book",
+  RsvPage: "book",
+  ShinglesPage: "book",
   CompoundingPage: "call",
   BlisterPage: "call",
 } as const;

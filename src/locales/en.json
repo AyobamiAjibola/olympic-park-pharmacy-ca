@@ -691,6 +691,206 @@
       "linkHref": "BOOKING_LINK"
     }
   },
+  "RsvPage": {
+    "metaTitle": "RSV Vaccine Calgary | Who Gets It Free in Alberta",
+    "metaDescription": "RSV vaccine in Calgary at Olympic Park Community Pharmacy. Free for eligible Albertans, including everyone 70 and older. One dose. Book online or call (403) 900-5553.",
+    "badge": "RSV vaccine",
+    "title": "RSV vaccine in Calgary",
+    "subTitle": "The RSV vaccine is free for eligible adults in Alberta, including everyone 70 and older living in the community. It's one dose, given any time of year. Book online or give us a call.",
+    "proofLine": "5.0 stars on Google from 30+ reviews.",
+    "proofQuote": "“He takes the time to clearly explain the purpose of each medication and discuss any potential side effects.”",
+    "ctaCall": "Call (403) 900-5553",
+    "ctaSecondary": "Book your RSV vaccine",
+    "areaLine": "At 30 Canada Olympic Common SW, Calgary, next to the family doctors.",
+    "quotesTitle": "What patients say",
+    "quotes": [
+      "“He takes the time to clearly explain the purpose of each medication and discuss any potential side effects.”",
+      "“Mr. Pramod was carefully ruling out any red flags to ensure that I received the most appropriate treatment and to help avoid an unnecessary emergency room visit.”",
+      "“super fast turnaround time. Great convenience with family doctors next door”"
+    ],
+    "quoteSource": "Google review",
+    "faqTitle": "Questions about the RSV vaccine",
+    "faqs": [
+      {
+        "q": "Who gets the RSV vaccine free in Alberta?",
+        "a": "Adults 70 and older living in the community. Adults 60 and older living in continuing care or seniors supportive living. First Nations, Métis and Inuit adults 60 and older. Since October 1, 2026, some high-risk adults aged 18 to 69 qualify too, including people who have had a lung transplant or a stem cell transplant, people on home oxygen and people on dialysis."
+      },
+      {
+        "q": "How much does the RSV vaccine cost in Alberta?",
+        "a": "It's free if you're eligible. Alberta pays for the adult RSV vaccine for the groups listed above. If you're not on the list, call us at (403) 900-5553 and ask."
+      },
+      {
+        "q": "How many doses of the RSV vaccine do I need?",
+        "a": "One. Alberta says only one dose is currently needed in a lifetime."
+      },
+      {
+        "q": "Can I get the RSV vaccine at a pharmacy in Alberta?",
+        "a": "Yes. Alberta says eligible adults can book their RSV vaccine at a community pharmacy. Book with us online or call (403) 900-5553."
+      },
+      {
+        "q": "When can I get the RSV vaccine?",
+        "a": "Any time of year. Alberta offers the free adult RSV vaccine year-round."
+      },
+      {
+        "q": "I'm not sure if I qualify. What should I do?",
+        "a": "Call us at (403) 900-5553 and tell us your age and health situation. We'll go through Alberta's list with you."
+      },
+      {
+        "q": "Can you deliver my prescriptions too?",
+        "a": "Yes. Delivery is free anywhere in Calgary and Airdrie. Order by 2pm for same-day delivery."
+      }
+    ],
+    "finalTitle": "One dose, done",
+    "finalText": "Book your RSV vaccine online or give us a call.",
+    "hours": "Monday to Friday 9am - 7pm, Saturday 10am - 4pm, Sunday 10am - 2pm",
+    "crossLinkText": "Getting your flu shot too? Free flu shots for anyone 5 and older",
+    "crossLinkHref": "/services/flu-shots",
+    "steps": {
+      "title": "How to book your RSV vaccine in Calgary",
+      "items": [
+        {
+          "title": "Check you qualify",
+          "text": "Look at Alberta's list in the questions below, or call us and we'll check it with you."
+        },
+        {
+          "title": "Book a time",
+          "text": "Book online or call us, and pick a time that suits you."
+        },
+        {
+          "title": "Get your vaccine",
+          "text": "Come to 30 Canada Olympic Common SW. Our pharmacist gives you the vaccine. One dose and you're done."
+        }
+      ]
+    },
+    "reasons": {
+      "title": "Why patients get their RSV vaccine here",
+      "items": [
+        {
+          "title": "Free if you qualify",
+          "text": "Alberta pays for the RSV vaccine for eligible adults, so it costs you nothing."
+        },
+        {
+          "title": "One dose for life",
+          "text": "Alberta says one dose is currently all you need. No yearly repeat."
+        },
+        {
+          "title": "Time for your questions",
+          "text": "Reviews say he explains each medicine and its side effects. Bring your questions about the vaccine and your other medicines."
+        },
+        {
+          "title": "Next to the family doctors",
+          "text": "We're at 30 Canada Olympic Common SW, next door to the family doctors."
+        }
+      ]
+    },
+    "prose": {
+      "title": "Why RSV matters after 70",
+      "paragraphs": [
+        "RSV is a common virus. Alberta says most people get mild, cold-like symptoms and recover on their own, but it can cause serious illness in older adults and in people with certain health conditions.",
+        "RSV season usually starts in late fall and lasts until spring. The free adult vaccine is offered all year, so you don't have to wait for a particular month."
+      ],
+      "linkText": "Book your RSV vaccine",
+      "linkHref": "BOOKING_LINK"
+    }
+  },
+  "ShinglesPage": {
+    "metaTitle": "Shingles Vaccine Calgary | Shingrix at Olympic Park Pharmacy",
+    "metaDescription": "Get the Shingrix shingles vaccine in Calgary at Olympic Park Community Pharmacy. Two doses, 2 to 6 months apart. Call (403) 900-5553 for today's price or book online.",
+    "badge": "Shingles vaccine",
+    "title": "Shingles vaccine in Calgary",
+    "subTitle": "We give Shingrix, the shingles vaccine, at 30 Canada Olympic Common SW. It's two doses, 2 to 6 months apart. Call us for today's price, or book online.",
+    "proofLine": "5.0 stars on Google from 30+ reviews.",
+    "proofQuote": "“He takes the time to clearly explain the purpose of each medication and discuss any potential side effects.”",
+    "ctaCall": "Call (403) 900-5553",
+    "ctaSecondary": "Book your shingles vaccine",
+    "areaLine": "At 30 Canada Olympic Common SW, Calgary, next to the family doctors.",
+    "quotesTitle": "What patients say",
+    "quotes": [
+      "“He takes the time to clearly explain the purpose of each medication and discuss any potential side effects.”",
+      "“Mr. Pramod was carefully ruling out any red flags to ensure that I received the most appropriate treatment and to help avoid an unnecessary emergency room visit.”",
+      "“super fast turnaround time. Great convenience with family doctors next door”"
+    ],
+    "quoteSource": "Google review",
+    "faqTitle": "Questions about the shingles vaccine",
+    "faqs": [
+      {
+        "q": "Is the shingles vaccine free in Alberta?",
+        "a": "Only for some people. Alberta says adults 18 and older who have had or will have an organ transplant, or who have had a stem cell transplant or CAR T-cell therapy, may get it free through public health. If you're 50 or older and none of those apply, you can still get the vaccine, but you pay for it."
+      },
+      {
+        "q": "How much does the shingles vaccine cost in Alberta?",
+        "a": "Call us at (403) 900-5553 and we'll give you today's price for both doses."
+      },
+      {
+        "q": "How many doses do I need?",
+        "a": "Two. Alberta says you get the second dose 2 to 6 months after the first. You need both for long-lasting protection, and boosters aren't recommended at this time."
+      },
+      {
+        "q": "Can I get it if I've already had shingles?",
+        "a": "Yes. Alberta says you need to wait 1 year after having shingles before you get the vaccine."
+      },
+      {
+        "q": "I had the Zostavax vaccine years ago. Can I still get Shingrix?",
+        "a": "Yes. Alberta says you can get Shingrix after Zostavax, but you need to wait at least 1 year."
+      },
+      {
+        "q": "How well does it work?",
+        "a": "Alberta says that if you're healthy and get both doses, protection against shingles is about 90%, and it lasts at least 4 years."
+      }
+    ],
+    "finalTitle": "Two doses, then you're set",
+    "finalText": "Call us for today's price, or book your first dose online.",
+    "hours": "Monday to Friday 9am - 7pm, Saturday 10am - 4pm, Sunday 10am - 2pm",
+    "crossLinkText": "Getting your flu shot too? Free flu shots for anyone 5 and older",
+    "crossLinkHref": "/services/flu-shots",
+    "steps": {
+      "title": "How to get your shingles vaccine in Calgary",
+      "items": [
+        {
+          "title": "Call or book",
+          "text": "Call us for today's price, or book your first dose online."
+        },
+        {
+          "title": "First dose",
+          "text": "Come to 30 Canada Olympic Common SW. Our pharmacist gives you the first dose."
+        },
+        {
+          "title": "Second dose",
+          "text": "Come back 2 to 6 months later for the second dose. You need both."
+        }
+      ]
+    },
+    "reasons": {
+      "title": "Why patients get their shingles vaccine here",
+      "items": [
+        {
+          "title": "Both doses in one place",
+          "text": "Get your first and second dose at the same pharmacy, with the same pharmacist."
+        },
+        {
+          "title": "Next to the family doctors",
+          "text": "We're at 30 Canada Olympic Common SW, next door to the family doctors."
+        },
+        {
+          "title": "Time for your questions",
+          "text": "Reviews say he explains each medicine and its side effects. Bring your questions about the vaccine and your other medicines."
+        },
+        {
+          "title": "Prescriptions delivered free",
+          "text": "While you're here, we can deliver your regular prescriptions free anywhere in Calgary and Airdrie."
+        }
+      ]
+    },
+    "prose": {
+      "title": "Who should think about the shingles vaccine",
+      "paragraphs": [
+        "Alberta says adults 50 and older can get the Shingrix vaccine. Most pay for it. Some adults who have had a transplant or CAR T-cell therapy may get it free through public health.",
+        "You can get it even if you've had shingles before, or if you're not sure you ever had chickenpox. If you had shingles, wait 1 year first."
+      ],
+      "linkText": "Book your shingles vaccine",
+      "linkHref": "BOOKING_LINK"
+    }
+  },
   "TravelPage": {
     "metaTitle": "Travel Vaccines Calgary | Olympic Park Community Pharmacy",
     "metaDescription": "Travel vaccines and travel consultations in Calgary. We stock every travel vaccine except yellow fever, check your record and can prescribe what to carry.",

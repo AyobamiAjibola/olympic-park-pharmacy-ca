@@ -33,7 +33,7 @@ async function writePage(file, meta, address) {
     tags.push('<link rel="preload" as="image" href="/pharmacy-hero.webp" fetchpriority="high">');
   }
   // React replaces the initial heading when it mounts the service page.
-  const template = service === "FluShotPage"
+  const template = ["FluShotPage", "RsvPage", "ShinglesPage"].includes(service)
     ? shell.replace('<div id="root"></div>', () => `<div id="root"><h1>${escape(en[service].title)}</h1></div>`)
     : shell;
   const html = template.replace("</head>", () => tags.join("\n    ") + "\n  </head>");
